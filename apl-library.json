@@ -1,0 +1,20 @@
+{
+  "name": "stem",
+  "package": "stem",
+  "version": "1.0.0",
+  "title": "مكتبة stem — التحكم في Tor للغة APL",
+  "description": "التحكم في Tor. كلمات عربية للغة APL تلف حزمة stem.",
+  "entry": "stem_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stem"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stem"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stem"
+}
